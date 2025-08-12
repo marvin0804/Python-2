@@ -1,0 +1,6 @@
+print("Herzlich Willkommen zum Währungsrechner!")
+print("")
+euro = float(input("Bitte Betrag in Euro eingeben: "))
+dollar = round( 1.16 * euro, 2)
+print(f"Der Betrag entspricht {dollar} $ ")
+input("Um zu beenden bitte ENTER drücken!")
